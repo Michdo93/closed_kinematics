@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <launch>
-  <include file="$(find simulation_gazebo)/launch/main.launch"/>
+  <include file="$(find simulation_gazebo)/launch/main.launch">
+    <arg name="pause" value="true"/>
+  </include>
   <include file="$(find closed_kinematics_description)/launch/spawn_closekinem_example.launch"/>
 
 </launch>
